@@ -68,6 +68,11 @@ c.Push the new image to the docker hub
 2.configure Prometheus as a data source in Grafana. 
 3.Create a simple Grafana dashboard that visualizes metrics collected by Prometheus 
 
+**Q8: Dev.to Post:**
+
+**1.Create an account in Dev.to website.**
+
+https://dev.to/dharshanaraviraj/snyk-449d
 
 
 
