@@ -97,7 +97,6 @@ e.Area of Interest:
 ![image](https://github.com/Dharshanaraviraj/73772121120/assets/151988879/3adee5ad-b71e-4ad3-a666-08a744d26f82)
 
 
-4.Deploy the same app in Github Pages.
 
 
 
