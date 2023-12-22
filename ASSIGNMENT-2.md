@@ -2,22 +2,25 @@
 
 **1.Download and install Ansible in the Ubuntu VM**
  
-2.Write a playbook to perform the below mentioned things: 5M
+**2.Write a playbook to perform the below mentioned things:** 
 a.Create a file named Registration_Number.txt 
 b.Create a file named Registration_Number
 c.Install the package called tree
 
+![image](https://github.com/Dharshanaraviraj/73772121120/assets/151988879/764fa007-0006-404c-80f5-1d66ec05a3b2)
+
+
 
 **3.Commit the Ansible playbook to GitHub repo**
-
-
-**4.Document all the steps with screenshots in GitHub Wiki**
 
 
 
 **Q2: Containerization and Orchestration | Docker** 
 
 **1.Download and install Docker**
+
+![image](https://github.com/Dharshanaraviraj/73772121120/assets/151988879/6f4a8182-9c8b-4241-8f29-b689e4988bab)
+
  
 ![image](https://github.com/Dharshanaraviraj/73772121120/assets/151988879/aff0517f-d900-456e-844d-5ed5ad4e743e)
 
@@ -34,6 +37,41 @@ b.Tag the alpine image with your register_number
 c.Push the new image to the docker hub
 
 ![image](https://github.com/Dharshanaraviraj/73772121120/assets/151988879/4cb20c1b-247a-4219-b436-697b796062ca)
+
+**Q3: Prometheus**
+
+**1.Download and install Prometheus** 
+
+![image](https://github.com/Dharshanaraviraj/73772121120/assets/151988879/1cd1c97e-9448-414e-a660-1c5970236205)
+
+
+**2.Configure Prometheus to scrape basic metrics from the machine itself.**
+
+![image](https://github.com/Dharshanaraviraj/73772121120/assets/151988879/1cd1c97e-9448-414e-a660-1c5970236205)
+
+
+
+**3.Confirm that Prometheus is up and running by accessing its web interface.**
+
+![image](https://github.com/Dharshanaraviraj/73772121120/assets/151988879/be157568-c50f-4906-b7b9-a51c8a9e105b)
+
+
+
+**4.Check the "Targets" page to ensure that Prometheus is successfully scraping metrics.**
+
+![image](https://github.com/Dharshanaraviraj/73772121120/assets/151988879/566260d3-0987-4fe8-97fc-9df12597df6e)
+
+**Q4: Grafana** 
+
+**1.Download and install Grafana.**
+
+2.configure Prometheus as a data source in Grafana. 
+3.Create a simple Grafana dashboard that visualizes metrics collected by Prometheus 
+
+
+
+
+
 
 
 
