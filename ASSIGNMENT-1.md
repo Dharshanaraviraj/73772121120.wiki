@@ -43,7 +43,7 @@
 
 
 
-**6.Commit the file to the repo. **
+**6.Commit the file to the repo.**
 
 ![image](https://github.com/Dharshanaraviraj/73772121120/assets/151988879/2d9944cb-e929-46e3-834e-a061e99b04da)
 
