@@ -1,6 +1,10 @@
-**Q1: Configuration Management | Ansible** 
+**Q1: Configuration Management | Ansible**
+ 
 
 **1.Download and install Ansible in the Ubuntu VM**
+
+![image](https://github.com/Dharshanaraviraj/73772121120/assets/151988879/f9e4e16c-e954-4323-b934-1c78ebe4fe12)
+
  
 **2.Write a playbook to perform the below mentioned things:** 
 a.Create a file named Registration_Number.txt 
@@ -12,6 +16,8 @@ c.Install the package called tree
 
 
 **3.Commit the Ansible playbook to GitHub repo**
+
+![image](https://github.com/Dharshanaraviraj/73772121120/assets/151988879/3d4a3ff6-1ce0-44d2-a859-1a7b23096671)
 
 
 
