@@ -1,3 +1,7 @@
+**1.Download and install Virtual Box**
+**2.Download the Ubuntu VM from osboxes.org** 
+**3.Import the Ubuntu VM in the virtual box by creating a new VM** 
+
 **4.Take the screenshot of the login screen of the Ubuntu OS.**
 
 ![image](https://github.com/Dharshanaraviraj/73772121120/assets/151988879/c5ee9ffc-4ce3-4930-8bb2-ef713f19b951)
